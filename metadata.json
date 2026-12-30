@@ -1,0 +1,6 @@
+{
+  "name": "caroz",
+  "description": "بازار حرفه‌ای خودرو، برای حرفه‌ای‌های این بازار — THE PROFESSIONAL AUTOMOTIVE MARKETPLACE",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-caroz-bg: #18191A;
+  --color-caroz-surface: #232323;
+  --color-caroz-card: #262729;
+  --color-caroz-border: #383838;
+  --color-caroz-accent: #FF8C32;
+  --color-caroz-gold: #FFD580;
+  --color-caroz-muted: #BDBDBD;
+  --font-display-en: "Montserrat", "Oswald", sans-serif;
+  --font-sans: "Vazirmatn", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    scroll-behavior: smooth;
+    background-color: #18191A;
+    color: #FFFFFF;
+    font-family: "Vazirmatn", system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #18191A;
+    color: #FFFFFF;
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid #FF8C32;
+    outline-offset: 2px;
+  }
+}
+
+.font-brand {
+  font-family: "Montserrat", "Oswald", sans-serif;
+  letter-spacing: 0.08em;
+}
+
+.font-condensed {
+  font-family: "Oswald", "Montserrat", sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.container-caroz {
+  max-width: 1400px;
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+@media (min-width: 768px) {
+  .container-caroz {
+    padding-inline: 24px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container-caroz {
+    padding-inline: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
